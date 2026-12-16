@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="mesh.mcs.0.0"/>
+  <project name="clo/qsdk/oss/da/debug_agent_headers" path="qsdk/qca/src/serviceability/debug_agent_headers" revision="0ed5127d12a8c916cb48fbc64b4f3666d5f4d84a" upstream="win.cloud.1.0"/>
+  <project name="clo/qsdk/oss/prpl-foundation/prplos/feeds/feed-amx" path="qsdk/qca/feeds/feed_amx" revision="8d4aaff276c86846ccf051112b51d168350f6713"/>
+  <project name="clo/qsdk/oss/prpl-foundation/prplos/feeds/feed-prplmesh" path="qsdk/qca/feeds/feed_prplmesh" revision="450099b780d38cc02555149a617e7b38424e78f8" upstream="mesh.mcs.0.0"/>
+  <project name="clo/qsdk/oss/prpl-foundation/prplos/feeds/feed_prplos" path="qsdk/qca/feeds/feed_prplos" revision="18072ac2a46521eaf2a770c30b7c322b11ca638b"/>
+  <project name="clo/qsdk/oss/rdk_mesh" path="qmesh/rdk_mesh" revision="295663b4a5b362612ae27bb95d4292719d09ae5d" upstream="mesh.mcs.0.0"/>
+</manifest>
